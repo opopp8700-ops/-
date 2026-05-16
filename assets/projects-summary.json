@@ -1,0 +1,28 @@
+{
+  "projects": [
+    {
+      "name": "تطبيق التوصيل",
+      "slug": "تطبيق-التوصيل",
+      "category": "apps",
+      "images": 8
+    },
+    {
+      "name": "تطبيق خطوة بخطوة الدراسي",
+      "slug": "تطبيق-خطوة-بخطوة-الدراسي",
+      "category": "apps",
+      "images": 7
+    },
+    {
+      "name": "لعبة الحلم",
+      "slug": "لعبة-الحلم",
+      "category": "games",
+      "images": 3
+    },
+    {
+      "name": "لعبة المشتكشف",
+      "slug": "لعبة-المشتكشف",
+      "category": "games",
+      "images": 6
+    }
+  ]
+}
